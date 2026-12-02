@@ -65,57 +65,69 @@ From APIs and interfaces to Terraform-managed cloud infrastructure, I work acros
 
 ### Languages
 
-<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat&amp;logo=python&amp;logoColor=white" height="28" />
-<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&amp;logo=javascript&amp;logoColor=black" height="28" />
-<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white" height="28" />
-<img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat&amp;logo=openjdk&amp;logoColor=white" height="28" />
-<img alt="C++" src="https://img.shields.io/badge/C++-00599C?style=flat&amp;logo=c%2B%2B&amp;logoColor=white" height="28" />
-<img alt="C" src="https://img.shields.io/badge/C-A8B9CC?style=flat&amp;logo=c&amp;logoColor=black" height="28" />
-<img alt="R" src="https://img.shields.io/badge/R-276DC3?style=flat&amp;logo=r&amp;logoColor=white" height="28" />
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat&amp;logo=python&amp;logoColor=white" height="28" />
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&amp;logo=javascript&amp;logoColor=black" height="28" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white" height="28" />
+  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat&amp;logo=openjdk&amp;logoColor=white" height="28" />
+  <img alt="C++" src="https://img.shields.io/badge/C++-00599C?style=flat&amp;logo=c%2B%2B&amp;logoColor=white" height="28" />
+  <img alt="C" src="https://img.shields.io/badge/C-A8B9CC?style=flat&amp;logo=c&amp;logoColor=black" height="28" />
+  <img alt="R" src="https://img.shields.io/badge/R-276DC3?style=flat&amp;logo=r&amp;logoColor=white" height="28" />
+</p>
 
 ### AI / ML & Data Science
 
-<img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&amp;logo=tensorflow&amp;logoColor=white" height="28" />
-<img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&amp;logo=pytorch&amp;logoColor=white" height="28" />
-<img alt="Keras" src="https://img.shields.io/badge/Keras-FF0000?style=flat&amp;logo=keras&amp;logoColor=white" height="28" />
-<img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&amp;logo=scikitlearn&amp;logoColor=white" height="28" />
-<img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=flat&amp;logo=pandas&amp;logoColor=white" height="28" />
-<img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat&amp;logo=numpy&amp;logoColor=white" height="28" />
+<p>
+  <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&amp;logo=tensorflow&amp;logoColor=white" height="28" />
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&amp;logo=pytorch&amp;logoColor=white" height="28" />
+  <img alt="Keras" src="https://img.shields.io/badge/Keras-FF0000?style=flat&amp;logo=keras&amp;logoColor=white" height="28" />
+  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&amp;logo=scikitlearn&amp;logoColor=white" height="28" />
+  <img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=flat&amp;logo=pandas&amp;logoColor=white" height="28" />
+  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat&amp;logo=numpy&amp;logoColor=white" height="28" />
+</p>
 
 ### Agentic AI & Automation
 
-<img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&amp;logo=langchain&amp;logoColor=white" height="28" />
-<img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&amp;logo=langgraph&amp;logoColor=white" height="28" />
-<img alt="CrewAI" src="https://img.shields.io/badge/CrewAI-FF4B4B?style=flat&amp;logo=crewai&amp;logoColor=white" height="28" />
-<img alt="AutoGen" src="./assets/badges/autogen.svg" height="28" />
-<img alt="MCP" src="https://img.shields.io/badge/Model%20Context%20Protocol-7B2FBE?style=flat&amp;logo=modelcontextprotocol&amp;logoColor=white" height="28" />
-<img alt="n8n" src="https://img.shields.io/badge/n8n-EA4B71?style=flat&amp;logo=n8n&amp;logoColor=white" height="28" />
-<img alt="Apache Airflow" src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat&amp;logo=apacheairflow&amp;logoColor=white" height="28" />
+<p>
+  <img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&amp;logo=langchain&amp;logoColor=white" height="28" />
+  <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&amp;logo=langgraph&amp;logoColor=white" height="28" />
+  <img alt="CrewAI" src="https://img.shields.io/badge/CrewAI-FF4B4B?style=flat&amp;logo=crewai&amp;logoColor=white" height="28" />
+  <img alt="AutoGen" src="./assets/badges/autogen.svg" height="28" />
+  <img alt="MCP" src="https://img.shields.io/badge/Model%20Context%20Protocol-7B2FBE?style=flat&amp;logo=modelcontextprotocol&amp;logoColor=white" height="28" />
+  <img alt="n8n" src="https://img.shields.io/badge/n8n-EA4B71?style=flat&amp;logo=n8n&amp;logoColor=white" height="28" />
+  <img alt="Apache Airflow" src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat&amp;logo=apacheairflow&amp;logoColor=white" height="28" />
+</p>
 
 ### Web Development
 
-<img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat&amp;logo=nextdotjs&amp;logoColor=white" height="28" />
-<img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat&amp;logo=react&amp;logoColor=61DAFB" height="28" />
-<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-005571?style=flat&amp;logo=fastapi&amp;logoColor=white" height="28" />
-<img alt="Laravel" src="https://img.shields.io/badge/Laravel-FF2D20?style=flat&amp;logo=laravel&amp;logoColor=white" height="28" />
-<img alt="TailwindCSS" src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&amp;logo=tailwindcss&amp;logoColor=white" height="28" />
+<p>
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat&amp;logo=nextdotjs&amp;logoColor=white" height="28" />
+  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat&amp;logo=react&amp;logoColor=61DAFB" height="28" />
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-005571?style=flat&amp;logo=fastapi&amp;logoColor=white" height="28" />
+  <img alt="Laravel" src="https://img.shields.io/badge/Laravel-FF2D20?style=flat&amp;logo=laravel&amp;logoColor=white" height="28" />
+  <img alt="TailwindCSS" src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&amp;logo=tailwindcss&amp;logoColor=white" height="28" />
+</p>
 
 ### Cloud & DevOps
 
-<img alt="AWS" src="./assets/badges/aws.svg" height="28" />
-<img alt="Google Cloud" src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&amp;logo=googlecloud&amp;logoColor=white" height="28" />
-<img alt="Terraform" src="https://img.shields.io/badge/Terraform-623CE4?style=flat&amp;logo=terraform&amp;logoColor=white" height="28" />
-<img alt="Docker" src="https://img.shields.io/badge/Docker-2CA5E0?style=flat&amp;logo=docker&amp;logoColor=white" height="28" />
-<img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat&amp;logo=kubernetes&amp;logoColor=white" height="28" />
-<img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&amp;logo=githubactions&amp;logoColor=white" height="28" />
+<p>
+  <img alt="AWS" src="./assets/badges/aws.svg" height="28" />
+  <img alt="Google Cloud" src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&amp;logo=googlecloud&amp;logoColor=white" height="28" />
+  <img alt="Terraform" src="https://img.shields.io/badge/Terraform-623CE4?style=flat&amp;logo=terraform&amp;logoColor=white" height="28" />
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2CA5E0?style=flat&amp;logo=docker&amp;logoColor=white" height="28" />
+  <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat&amp;logo=kubernetes&amp;logoColor=white" height="28" />
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&amp;logo=githubactions&amp;logoColor=white" height="28" />
+</p>
 
 ### Databases & Tools
 
-<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-316192?style=flat&amp;logo=postgresql&amp;logoColor=white" height="28" />
-<img alt="Oracle" src="./assets/badges/oracle.svg" height="28" />
-<img alt="Firebase" src="https://img.shields.io/badge/Firebase-039BE5?style=flat&amp;logo=firebase&amp;logoColor=white" height="28" />
-<img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat&amp;logo=git&amp;logoColor=white" height="28" />
-<img alt="Figma" src="https://img.shields.io/badge/Figma-F24E1E?style=flat&amp;logo=figma&amp;logoColor=white" height="28" />
+<p>
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-316192?style=flat&amp;logo=postgresql&amp;logoColor=white" height="28" />
+  <img alt="Oracle" src="./assets/badges/oracle.svg" height="28" />
+  <img alt="Firebase" src="https://img.shields.io/badge/Firebase-039BE5?style=flat&amp;logo=firebase&amp;logoColor=white" height="28" />
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat&amp;logo=git&amp;logoColor=white" height="28" />
+  <img alt="Figma" src="https://img.shields.io/badge/Figma-F24E1E?style=flat&amp;logo=figma&amp;logoColor=white" height="28" />
+</p>
 
 ## Contribution Activity
 
