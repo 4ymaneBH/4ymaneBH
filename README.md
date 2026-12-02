@@ -8,19 +8,21 @@
 
 <div align="center">
 
-[![Profile Views](https://komarev.com/ghpvc/?username=4ymaneBH&label=Profile%20Views&color=16a34a&style=flat-square)](https://github.com/4ymaneBH)
+[![Profile Views](https://komarev.com/ghpvc/?username=4ymaneBH&label=Profile%20Views&color=16a34a&style=flat)](https://github.com/4ymaneBH)
 &nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aymanebouhou1/)
+[![LinkedIn](./assets/badges/linkedin.svg)](https://www.linkedin.com/in/aymanebouhou1/)
 &nbsp;
-[![Email](https://img.shields.io/badge/Email-EA580C?style=flat-square&logo=gmail&logoColor=white)](mailto:aymane.h.contact@gmail.com)
+[![Email](https://img.shields.io/badge/Email-EA580C?style=flat&logo=gmail&logoColor=white)](mailto:aymane.h.contact@gmail.com)
 
 </div>
 
----
+<table role="presentation" width="100%">
+<tr>
+<td>
 
 ## About Me
 
-<h2 align="center">Aymane Bouhou</h2>
+<h3 align="center">Aymane Bouhou</h3>
 
 <p align="center"><strong>AI Engineer</strong> · Building AI agents, digital health products, and useful software</p>
 
@@ -31,10 +33,10 @@
 </p>
 
 <p align="center">
-  <img alt="AI Agents" src="https://img.shields.io/badge/Focus-AI%20Agents-2563EB?style=flat-square" />
-  <img alt="MCP Toolchains" src="https://img.shields.io/badge/Build-MCP%20Toolchains-7C3AED?style=flat-square" />
-  <img alt="Full-Stack Products" src="https://img.shields.io/badge/Ship-Full--Stack%20Products-16A34A?style=flat-square" />
-  <img alt="Workflow Automation" src="https://img.shields.io/badge/Automate-n8n%20%26%20Airflow-EA580C?style=flat-square" />
+  <img alt="AI Agents" src="https://img.shields.io/badge/Focus-AI%20Agents-2563EB?style=flat&logo=langgraph&logoColor=white" />
+  <img alt="MCP Toolchains" src="https://img.shields.io/badge/Build-MCP%20Toolchains-7C3AED?style=flat&logo=modelcontextprotocol&logoColor=white" />
+  <img alt="Full-Stack Products" src="https://img.shields.io/badge/Ship-Full--Stack%20Products-16A34A?style=flat&logo=react&logoColor=white" />
+  <img alt="Workflow Automation" src="https://img.shields.io/badge/Automate-n8n%20%26%20Airflow-EA580C?style=flat&logo=n8n&logoColor=white" />
 </p>
 
 ### AI systems that connect models to real tools and workflows
@@ -55,65 +57,65 @@ From APIs and interfaces to Terraform-managed cloud infrastructure, I work acros
 
 </div>
 
----
+</td>
+</tr>
+</table>
 
 ## Tech Stack
 
 ### Languages
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat&amp;logo=python&amp;logoColor=white" height="28" />
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&amp;logo=javascript&amp;logoColor=black" height="28" />
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white" height="28" />
+<img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat&amp;logo=openjdk&amp;logoColor=white" height="28" />
+<img alt="C++" src="https://img.shields.io/badge/C++-00599C?style=flat&amp;logo=c%2B%2B&amp;logoColor=white" height="28" />
+<img alt="C" src="https://img.shields.io/badge/C-A8B9CC?style=flat&amp;logo=c&amp;logoColor=black" height="28" />
+<img alt="R" src="https://img.shields.io/badge/R-276DC3?style=flat&amp;logo=r&amp;logoColor=white" height="28" />
 
 ### AI / ML & Data Science
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-FF0000?style=for-the-badge&logo=keras&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+<img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&amp;logo=tensorflow&amp;logoColor=white" height="28" />
+<img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&amp;logo=pytorch&amp;logoColor=white" height="28" />
+<img alt="Keras" src="https://img.shields.io/badge/Keras-FF0000?style=flat&amp;logo=keras&amp;logoColor=white" height="28" />
+<img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&amp;logo=scikitlearn&amp;logoColor=white" height="28" />
+<img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=flat&amp;logo=pandas&amp;logoColor=white" height="28" />
+<img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat&amp;logo=numpy&amp;logoColor=white" height="28" />
 
 ### Agentic AI & Automation
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![CrewAI](https://img.shields.io/badge/CrewAI-FF4B4B?style=for-the-badge&logo=crewai&logoColor=white)
-![AutoGen](https://img.shields.io/badge/AutoGen-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-![MCP](https://img.shields.io/badge/Model%20Context%20Protocol-7B2FBE?style=for-the-badge&logo=anthropic&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+<img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&amp;logo=langchain&amp;logoColor=white" height="28" />
+<img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&amp;logo=langgraph&amp;logoColor=white" height="28" />
+<img alt="CrewAI" src="https://img.shields.io/badge/CrewAI-FF4B4B?style=flat&amp;logo=crewai&amp;logoColor=white" height="28" />
+<img alt="AutoGen" src="./assets/badges/autogen.svg" height="28" />
+<img alt="MCP" src="https://img.shields.io/badge/Model%20Context%20Protocol-7B2FBE?style=flat&amp;logo=modelcontextprotocol&amp;logoColor=white" height="28" />
+<img alt="n8n" src="https://img.shields.io/badge/n8n-EA4B71?style=flat&amp;logo=n8n&amp;logoColor=white" height="28" />
+<img alt="Apache Airflow" src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat&amp;logo=apacheairflow&amp;logoColor=white" height="28" />
 
 ### Web Development
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
+<img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat&amp;logo=nextdotjs&amp;logoColor=white" height="28" />
+<img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat&amp;logo=react&amp;logoColor=61DAFB" height="28" />
+<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-005571?style=flat&amp;logo=fastapi&amp;logoColor=white" height="28" />
+<img alt="Laravel" src="https://img.shields.io/badge/Laravel-FF2D20?style=flat&amp;logo=laravel&amp;logoColor=white" height="28" />
+<img alt="TailwindCSS" src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&amp;logo=tailwindcss&amp;logoColor=white" height="28" />
 
 ### Cloud & DevOps
 
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-623CE4?style=for-the-badge&logo=terraform&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+<img alt="AWS" src="./assets/badges/aws.svg" height="28" />
+<img alt="Google Cloud" src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&amp;logo=googlecloud&amp;logoColor=white" height="28" />
+<img alt="Terraform" src="https://img.shields.io/badge/Terraform-623CE4?style=flat&amp;logo=terraform&amp;logoColor=white" height="28" />
+<img alt="Docker" src="https://img.shields.io/badge/Docker-2CA5E0?style=flat&amp;logo=docker&amp;logoColor=white" height="28" />
+<img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat&amp;logo=kubernetes&amp;logoColor=white" height="28" />
+<img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&amp;logo=githubactions&amp;logoColor=white" height="28" />
 
 ### Databases & Tools
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=firebase&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-
----
+<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-316192?style=flat&amp;logo=postgresql&amp;logoColor=white" height="28" />
+<img alt="Oracle" src="./assets/badges/oracle.svg" height="28" />
+<img alt="Firebase" src="https://img.shields.io/badge/Firebase-039BE5?style=flat&amp;logo=firebase&amp;logoColor=white" height="28" />
+<img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat&amp;logo=git&amp;logoColor=white" height="28" />
+<img alt="Figma" src="https://img.shields.io/badge/Figma-F24E1E?style=flat&amp;logo=figma&amp;logoColor=white" height="28" />
 
 ## Contribution Activity
 
@@ -135,8 +137,6 @@ From APIs and interfaces to Terraform-managed cloud infrastructure, I work acros
 </picture>
 
 </div>
-
----
 
 ## 🤝 Open to
 
