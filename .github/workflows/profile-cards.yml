@@ -1,0 +1,51 @@
+name: Profile cards
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "profile/**"
+      - "!profile/cards/**"
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/profile-cards.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Fetch GitHub statistics
+        run: |
+          if [ -z "$PROFILE_PRIVATE_TOKEN" ]; then
+            echo "::error::Set SUMMARY_GITHUB_TOKEN to refresh statistics for private repositories."
+            exit 1
+          fi
+          npm run fetch
+        env:
+          PROFILE_PRIVATE_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN }}
+      - run: npm run render
+      - name: Commit regenerated cards
+        run: |
+          git add -- README.md profile/cards
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "docs(profile): Refresh GitHub profile cards"
+          git push

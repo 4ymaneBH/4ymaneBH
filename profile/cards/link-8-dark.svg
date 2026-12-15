@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="295" height="99" viewBox="0 0 295 99" role="img" aria-labelledby="title">
+  <title id="title">X</title>
+  <style>
+    @font-face{font-family:ProfileMono;src:url(data:font/woff2;base64,d09GMgABAAAAAAKsABAAAAAABbAAAAJTAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhQbHhwoBmA/U1RBVF4ANBEIClhmCwYAATYCJAMGBCAFhD4HIAwHG54EyD4E8IZY6rcoCGIDmqRo23GE3atNEiuG83Xi+8bDw72/c+97//82jTE5CqOyKCocQIFnAWUB7YGLE4vG8vns8i8CeEKWoKvJ6ryaC1yUQlsKlVSmywuB7X4bW0IJdFEqWWgRLv8bsQowuv/L/Au3XB/rq2p1rRzqqZugLzpWSyTEQMYGD7PuvYkBRV5Aix7hkcNcl+2ShlqPhobXlJeclz8RaAKEQhr0qnALnf3jCFbCP6DA4wrwurGLMh8i4Wa7zGluW4XczgBL8U+xippoBpJ6AAEAiwNwjWm6/v5T/HBlBLf7r8lx/g6DAoRQJ9FKwCh+S3MwDmwe6uGiEMYlClQIGdEAAgUyRG6bPEfKu7EKxC1IFMNxiFE0CEo5sNL0cfsKEOKfKJCgRKATDAEoAdEZNjcbNnEi4ei0qbDpmdDJ04n7JY8XNR+1DeN6q2C2twDX0iN9XVxfe9sq6OvL5ztAIOfEn/0UshZV/xssCO/wdrZ3Crzdvbx/MpPTwiOqEgQfLXKlAM+aAQdy5DRmFU3r2FFnX1WAWiHRaFshyhBw7uPQ0OuBphZPtDBvl5ZmqbSiWz+pmpbj4KBJOxXR4olGoUnDnYpGKJbpvCifHgzl4SSZonDSODC9FEwrC+XkYxug89GVG6XQ+HlQlkkKi81J50PUqFCjWnU/J+ZG/Maq1OnVqo7eTeOJzTY6wzJrY0XUqPJliHEOCvLyVRpm0bkoJAzRwo9x0FlsRBEHhjHYalWqpHFiHPzmVZDovCoJUyv3lsUE8PafGhDqx2FPHAAA) format("woff2")}
+    svg{font-family:ProfileMono,'Courier New',monospace}
+    .pop,.rise,.flip,.trace,.flash,.noise,.sweep{transform-box:fill-box;transform-origin:center;animation-duration:12s;animation-iteration-count:infinite}
+    .pop{animation-name:pop}.rise{animation-name:rise}.flip{animation-name:flip}.trace{animation-name:trace;transform-origin:top}.flash{animation-name:flash}
+    .noise{opacity:0;animation-name:noise}.sweep{opacity:0;animation-name:sweep}
+    @keyframes pop{0%,100%{opacity:0;transform:scale(.4)}12%,86%{opacity:1;transform:scale(1)}94%{opacity:0;transform:scale(.4)}}
+    @keyframes rise{0%,100%{opacity:0;transform:translateY(-18px)}15%,86%{opacity:1;transform:translateY(0)}94%{opacity:0;transform:translateY(10px)}}
+    @keyframes flip{0%,100%{opacity:0;transform:scaleX(0)}14%,86%{opacity:1;transform:scaleX(1)}94%{opacity:0;transform:scaleX(0)}}
+    @keyframes trace{0%,100%{opacity:0;transform:scaleY(0)}19%,86%{opacity:1;transform:scaleY(1)}94%{opacity:0;transform:scaleY(0)}}
+    @keyframes flash{0%,100%{opacity:0}15%,86%{opacity:1}94%{opacity:0}}
+    @keyframes noise{0%,95%,100%{opacity:.85}14%,87%{opacity:0}}
+    @keyframes sweep{0%,22%,41%,100%{opacity:0}25%,34%{opacity:.24}22%{transform:translateX(-30px)}41%{transform:translateX(610px)}}
+    @media(prefers-reduced-motion:reduce){.pop,.rise,.flip,.trace,.flash,.noise,.sweep{animation:none}}
+  </style>
+  <rect x="1" y="1" width="293" height="97" fill="#140A0B" stroke="#2E1A1C"/>
+  <rect x="21" y="25" width="49" height="49" fill="#24100F"/><g class="flip" style="animation-delay:1120ms"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z" fill="#FF5A5E" fill-rule="evenodd" transform="translate(33 37) scale(1.0416666666666667)"/></g><text x="86" y="58" font-size="23" fill="#FBF3EC" text-anchor="start">X</text><text x="272" y="58" font-size="23" fill="#FF5A5E" text-anchor="end">↗</text>
+</svg>
