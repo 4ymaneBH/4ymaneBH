@@ -55,17 +55,17 @@ function header(theme) {
   }
 
   const body = [
-    rect(43, 40, 337, 337, theme.squares[0], { radius: 12, stroke: theme.border }),
+    rect(43, 40, 337, 337, theme.squares[0], { stroke: theme.border }),
     blocks(avatar, ({ x, y, shade }) => {
-      if (shade < 0) return rect(52 + x * 8, 49 + y * 8, 7, 7, theme.squares[1], { radius: 1.6, opacity: 0.15 });
-      return animate('pop', x * 14 + y * 11, rect(52 + x * 8, 49 + y * 8, 7, 7, theme.portrait[shade], { radius: 1.6 }));
+      if (shade < 0) return rect(52 + x * 8, 49 + y * 8, 7, 7, theme.squares[1], { opacity: 0.15 });
+      return animate('pop', x * 14 + y * 11, rect(52 + x * 8, 49 + y * 8, 7, 7, theme.portrait[shade]));
     }),
     rect(418, 48, 1, 324, theme.border),
     label(462, 91, `@${config.username}`, { size: 26, fill: accent }),
     grid.join(''),
     blocks(pixels, ({ x, y }) => animate('pop', 160 + x * 22 + y * 13, nameSquare(x, y, theme.squares[3 + (x + y) % 2]))),
     `<clipPath id="name-pixels">${blocks(pixels, ({ x, y }) => nameSquare(x, y, '#fff'))}</clipPath>`,
-    `<g clip-path="url(#name-pixels)">${animate('sweep', 0, rect(442, 117, 80, 159, '#FFF4E9', { radius: 0 }))}</g>`,
+    `<g clip-path="url(#name-pixels)">${animate('sweep', 0, rect(442, 117, 80, 159, '#FFF4E9'))}</g>`,
     label(462, 328, config.role, { size: 27 }),
     label(462, 367, config.location, { size: 23, fill: muted }),
   ].join('\n  ');
@@ -97,7 +97,7 @@ function stack(theme) {
   const tiles = blocks(config.stack, ({ name, icon: logo }, i) => {
     const x = 45 + (i % 8) * 150;
     const y = 89 + Math.floor(i / 8) * 129;
-    return rect(x, y, 140, 116, theme.squares[0], { radius: 11, stroke: theme.border })
+    return rect(x, y, 140, 116, theme.squares[0], { stroke: theme.border })
       + animate('flip', i * 91, icon(logo, x + 50, y + 18, 40)
         + label(x + 70, y + 91, name, { size: name.length > 12 ? 15 : 18, anchor: 'middle' }));
   });
@@ -203,7 +203,7 @@ function project(theme, item, index) {
   let x = 41;
   const badges = blocks(tags, (tag) => {
     const width = tag.length * 11 + 23;
-    const badge = rect(x, 211, width, 34, theme.squares[0], { radius: 7, stroke: theme.border })
+    const badge = rect(x, 211, width, 34, theme.squares[0], { stroke: theme.border })
       + label(x + 11, 234, tag, { size: 17, fill: muted });
     x += width + 9;
     return badge;
@@ -214,7 +214,7 @@ function project(theme, item, index) {
     body: rect(41, 42, 13, 13, accent) + label(67, 58, name, { size: 29 })
       + label(588, 57, '↗', { size: 30, fill: accent, anchor: 'end' })
       + blocks(wrap(description, 43), (line, i) => label(41, 106 + i * 29, line, { size: 21, fill: muted }))
-      + rect(42, 175, 12, 12, languageColors[language] ?? accent, { radius: 6 })
+      + rect(42, 175, 12, 12, languageColors[language] ?? accent)
       + label(64, 186, language, { size: 20 }) + animate('pop', index * 120, badges),
   };
 }
@@ -223,7 +223,7 @@ function link(theme, item, index) {
   const { name, icon: logo, url } = item;
   return {
     id: `link-${index + 1}`, width: 295, height: 99, url, alt: name,
-    body: rect(21, 25, 49, 49, theme.squares[0], { radius: 9 })
+    body: rect(21, 25, 49, 49, theme.squares[0])
       + animate('flip', index * 160, icon(logo, 33, 37, 25))
       + label(86, 58, name, { size: 23 }) + label(272, 58, '↗', { size: 23, fill: accent, anchor: 'end' }),
   };

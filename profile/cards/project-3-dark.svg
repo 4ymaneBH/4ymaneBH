@@ -15,9 +15,9 @@
     @keyframes sweep{0%,22%,41%,100%{opacity:0}25%,34%{opacity:.24}22%{transform:translateX(-30px)}41%{transform:translateX(610px)}}
     @media(prefers-reduced-motion:reduce){.pop,.rise,.flip,.trace,.flash,.noise,.sweep{animation:none}}
   </style>
-  <rect x="1" y="1" width="628" height="270" rx="22" fill="#140A0B" stroke="#2E1A1C"/>
-  <rect x="41" y="42" width="13" height="13" rx="3" fill="#FF5A5E"/><text x="67" y="58" font-size="29" fill="#FBF3EC" text-anchor="start">Multi-Agent Research</text><text x="588" y="57" font-size="30" fill="#FF5A5E" text-anchor="end">↗</text><text x="41" y="106" font-size="21" fill="#A98F8B" text-anchor="start">Coordinate parallel research with LangGraph</text>
-  <text x="41" y="135" font-size="21" fill="#A98F8B" text-anchor="start">and produce reports with evidence.</text><rect x="42" y="175" width="12" height="12" rx="6" fill="#DA5B0B"/><text x="64" y="186" font-size="20" fill="#FBF3EC" text-anchor="start">Jupyter Notebook</text><g class="pop" style="animation-delay:240ms"><rect x="41" y="211" width="122" height="34" rx="7" fill="#24100F" stroke="#2E1A1C"/><text x="52" y="234" font-size="17" fill="#A98F8B" text-anchor="start">LangGraph</text>
-  <rect x="172" y="211" width="56" height="34" rx="7" fill="#24100F" stroke="#2E1A1C"/><text x="183" y="234" font-size="17" fill="#A98F8B" text-anchor="start">MCP</text>
-  <rect x="237" y="211" width="111" height="34" rx="7" fill="#24100F" stroke="#2E1A1C"/><text x="248" y="234" font-size="17" fill="#A98F8B" text-anchor="start">Research</text></g>
+  <rect x="1" y="1" width="628" height="270" fill="#140A0B" stroke="#2E1A1C"/>
+  <rect x="41" y="42" width="13" height="13" fill="#FF5A5E"/><text x="67" y="58" font-size="29" fill="#FBF3EC" text-anchor="start">Multi-Agent Research</text><text x="588" y="57" font-size="30" fill="#FF5A5E" text-anchor="end">↗</text><text x="41" y="106" font-size="21" fill="#A98F8B" text-anchor="start">Coordinate parallel research with LangGraph</text>
+  <text x="41" y="135" font-size="21" fill="#A98F8B" text-anchor="start">and produce reports with evidence.</text><rect x="42" y="175" width="12" height="12" fill="#DA5B0B"/><text x="64" y="186" font-size="20" fill="#FBF3EC" text-anchor="start">Jupyter Notebook</text><g class="pop" style="animation-delay:240ms"><rect x="41" y="211" width="122" height="34" fill="#24100F" stroke="#2E1A1C"/><text x="52" y="234" font-size="17" fill="#A98F8B" text-anchor="start">LangGraph</text>
+  <rect x="172" y="211" width="56" height="34" fill="#24100F" stroke="#2E1A1C"/><text x="183" y="234" font-size="17" fill="#A98F8B" text-anchor="start">MCP</text>
+  <rect x="237" y="211" width="111" height="34" fill="#24100F" stroke="#2E1A1C"/><text x="248" y="234" font-size="17" fill="#A98F8B" text-anchor="start">Research</text></g>
 </svg>

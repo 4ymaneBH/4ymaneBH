@@ -15,9 +15,9 @@
     @keyframes sweep{0%,22%,41%,100%{opacity:0}25%,34%{opacity:.24}22%{transform:translateX(-30px)}41%{transform:translateX(610px)}}
     @media(prefers-reduced-motion:reduce){.pop,.rise,.flip,.trace,.flash,.noise,.sweep{animation:none}}
   </style>
-  <rect x="1" y="1" width="628" height="270" rx="22" fill="#FBF3EC" stroke="#EAD3CC"/>
-  <rect x="41" y="42" width="13" height="13" rx="3" fill="#9A0B10"/><text x="67" y="58" font-size="29" fill="#1E0B0C" text-anchor="start">Medical Voice Assistant</text><text x="588" y="57" font-size="30" fill="#9A0B10" text-anchor="end">↗</text><text x="41" y="106" font-size="21" fill="#7A5E5A" text-anchor="start">A voice assistant for medical</text>
-  <text x="41" y="135" font-size="21" fill="#7A5E5A" text-anchor="start">administration with an evaluation suite.</text><rect x="42" y="175" width="12" height="12" rx="6" fill="#3572A5"/><text x="64" y="186" font-size="20" fill="#1E0B0C" text-anchor="start">Python</text><g class="pop" style="animation-delay:360ms"><rect x="41" y="211" width="111" height="34" rx="7" fill="#F1E2DD" stroke="#EAD3CC"/><text x="52" y="234" font-size="17" fill="#7A5E5A" text-anchor="start">Voice AI</text>
-  <rect x="161" y="211" width="177" height="34" rx="7" fill="#F1E2DD" stroke="#EAD3CC"/><text x="172" y="234" font-size="17" fill="#7A5E5A" text-anchor="start">Digital health</text>
-  <rect x="347" y="211" width="133" height="34" rx="7" fill="#F1E2DD" stroke="#EAD3CC"/><text x="358" y="234" font-size="17" fill="#7A5E5A" text-anchor="start">Evaluation</text></g>
+  <rect x="1" y="1" width="628" height="270" fill="#FBF3EC" stroke="#EAD3CC"/>
+  <rect x="41" y="42" width="13" height="13" fill="#9A0B10"/><text x="67" y="58" font-size="29" fill="#1E0B0C" text-anchor="start">Medical Voice Assistant</text><text x="588" y="57" font-size="30" fill="#9A0B10" text-anchor="end">↗</text><text x="41" y="106" font-size="21" fill="#7A5E5A" text-anchor="start">A voice assistant for medical</text>
+  <text x="41" y="135" font-size="21" fill="#7A5E5A" text-anchor="start">administration with an evaluation suite.</text><rect x="42" y="175" width="12" height="12" fill="#3572A5"/><text x="64" y="186" font-size="20" fill="#1E0B0C" text-anchor="start">Python</text><g class="pop" style="animation-delay:360ms"><rect x="41" y="211" width="111" height="34" fill="#F1E2DD" stroke="#EAD3CC"/><text x="52" y="234" font-size="17" fill="#7A5E5A" text-anchor="start">Voice AI</text>
+  <rect x="161" y="211" width="177" height="34" fill="#F1E2DD" stroke="#EAD3CC"/><text x="172" y="234" font-size="17" fill="#7A5E5A" text-anchor="start">Digital health</text>
+  <rect x="347" y="211" width="133" height="34" fill="#F1E2DD" stroke="#EAD3CC"/><text x="358" y="234" font-size="17" fill="#7A5E5A" text-anchor="start">Evaluation</text></g>
 </svg>

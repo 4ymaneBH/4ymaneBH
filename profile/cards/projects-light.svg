@@ -15,6 +15,6 @@
     @keyframes sweep{0%,22%,41%,100%{opacity:0}25%,34%{opacity:.24}22%{transform:translateX(-30px)}41%{transform:translateX(610px)}}
     @media(prefers-reduced-motion:reduce){.pop,.rise,.flip,.trace,.flash,.noise,.sweep{animation:none}}
   </style>
-  <rect x="1" y="1" width="1278" height="91" rx="22" fill="#FBF3EC" stroke="#EAD3CC"/>
+  <rect x="1" y="1" width="1278" height="91" fill="#FBF3EC" stroke="#EAD3CC"/>
   <text x="45" y="57" font-size="32" fill="#1E0B0C" text-anchor="start">Selected projects</text>
 </svg>

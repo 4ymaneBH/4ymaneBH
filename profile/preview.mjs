@@ -22,7 +22,7 @@ createServer(async (request, response) => {
   *{box-sizing:border-box}
   body{margin:0;background:#eaeef2;font:16px system-ui,sans-serif}
   main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,640px),1fr));gap:16px;padding:16px;margin:auto;max-width:1810px}
-  section{border-radius:12px;padding:clamp(12px,2vw,32px)}
+  section{padding:clamp(12px,2vw,32px)}
   .light{background:#fff;color:#1f2328}.dark{background:#0d1117;color:#f0f6fc}
   h1{margin:0 0 16px;font-size:20px}
   p{margin:0 0 16px}p:last-child{margin-bottom:0}

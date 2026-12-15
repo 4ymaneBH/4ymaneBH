@@ -27,8 +27,8 @@ export function label(x, y, value, { size = 24, fill = 'var(--text)', anchor = '
   return `<text x="${x}" y="${y}" font-size="${size}" fill="${fill}" text-anchor="${anchor}">${escape(value)}</text>`;
 }
 
-export function rect(x, y, width, height, fill, { radius = 3, stroke, opacity } = {}) {
-  return `<rect x="${x}" y="${y}" width="${width}" height="${height}" rx="${radius}" fill="${fill}"${stroke ? ` stroke="${stroke}"` : ''}${opacity === undefined ? '' : ` opacity="${opacity}"`}/>`;
+export function rect(x, y, width, height, fill, { stroke, opacity } = {}) {
+  return `<rect x="${x}" y="${y}" width="${width}" height="${height}" fill="${fill}"${stroke ? ` stroke="${stroke}"` : ''}${opacity === undefined ? '' : ` opacity="${opacity}"`}/>`;
 }
 
 export function animate(kind, delay, contents) {
@@ -90,7 +90,7 @@ export async function svg(card, theme) {
     @keyframes sweep{0%,22%,41%,100%{opacity:0}25%,34%{opacity:.24}22%{transform:translateX(-30px)}41%{transform:translateX(610px)}}
     @media(prefers-reduced-motion:reduce){.pop,.rise,.flip,.trace,.flash,.noise,.sweep{animation:none}}
   </style>
-  ${rect(1, 1, width - 2, height - 2, theme.paper, { radius: 22, stroke: theme.border })}
+  ${rect(1, 1, width - 2, height - 2, theme.paper, { stroke: theme.border })}
   ${artwork}
 </svg>
 `;
