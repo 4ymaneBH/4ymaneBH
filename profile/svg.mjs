@@ -32,7 +32,7 @@ export function rect(x, y, width, height, fill, { radius = 3, stroke, opacity } 
 }
 
 export function animate(kind, delay, contents) {
-  return `<g class="${kind}" style="--delay:${delay}ms">${contents}</g>`;
+  return `<g class="${kind}" style="animation-delay:${delay}ms">${contents}</g>`;
 }
 
 export function icon(name, x, y, size) {
@@ -72,12 +72,13 @@ async function embeddedFont(body) {
 export async function svg(card, theme) {
   const { width, height, alt, body, seconds = 12 } = card;
   const fontData = await embeddedFont(body);
+  const artwork = body.replace(/var\(--(text|muted|accent)\)/g, (_, color) => theme[color]);
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-labelledby="title">
   <title id="title">${escape(alt)}</title>
   <style>
     @font-face{font-family:ProfileMono;src:url(data:font/woff2;base64,${fontData}) format("woff2")}
-    svg{--text:${theme.text};--muted:${theme.muted};--accent:${theme.accent};--cycle:${seconds}s;font-family:ProfileMono,'Courier New',monospace}
-    .pop,.rise,.flip,.trace,.flash,.noise,.sweep{transform-box:fill-box;transform-origin:center;animation-duration:var(--cycle);animation-delay:var(--delay);animation-iteration-count:infinite}
+    svg{font-family:ProfileMono,'Courier New',monospace}
+    .pop,.rise,.flip,.trace,.flash,.noise,.sweep{transform-box:fill-box;transform-origin:center;animation-duration:${seconds}s;animation-iteration-count:infinite}
     .pop{animation-name:pop}.rise{animation-name:rise}.flip{animation-name:flip}.trace{animation-name:trace;transform-origin:top}.flash{animation-name:flash}
     .noise{opacity:0;animation-name:noise}.sweep{opacity:0;animation-name:sweep}
     @keyframes pop{0%,100%{opacity:0;transform:scale(.4)}12%,86%{opacity:1;transform:scale(1)}94%{opacity:0;transform:scale(.4)}}
@@ -90,7 +91,7 @@ export async function svg(card, theme) {
     @media(prefers-reduced-motion:reduce){.pop,.rise,.flip,.trace,.flash,.noise,.sweep{animation:none}}
   </style>
   ${rect(1, 1, width - 2, height - 2, theme.paper, { radius: 22, stroke: theme.border })}
-  ${body}
+  ${artwork}
 </svg>
 `;
 }

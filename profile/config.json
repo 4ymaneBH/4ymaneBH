@@ -11,8 +11,8 @@
   "about": [
     { "date": "now", "message": "Build AI agents and digital health products" },
     { "date": "ongoing", "message": "Connect language models to real workflows with MCP" },
-    { "date": "shipped", "message": "Publish a drug label research tool with source evidence" },
-    { "date": "earlier", "message": "Build a voice assistant for medical administration" }
+    { "date": "Nov 2026", "message": "Publish a drug label research tool with source evidence" },
+    { "date": "Oct 2026", "message": "Build a voice assistant for medical administration" }
   ],
   "stack": [
     { "name": "Python", "icon": "siPython" },
@@ -21,7 +21,7 @@
     { "name": "LangGraph", "icon": "siLanggraph" },
     { "name": "CrewAI", "icon": "siCrewai" },
     { "name": "MCP", "icon": "siModelcontextprotocol" },
-    { "name": "n8n", "icon": "siN8N" },
+    { "name": "n8n", "icon": "siN8n" },
     { "name": "Airflow", "icon": "siApacheairflow" },
     { "name": "FastAPI", "icon": "siFastapi" },
     { "name": "Next.js", "icon": "siNextdotjs" },

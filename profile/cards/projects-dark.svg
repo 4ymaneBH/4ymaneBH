@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="93" viewBox="0 0 1280 93" role="img" aria-labelledby="title">
+  <title id="title">Selected projects</title>
+  <style>
+    @font-face{font-family:ProfileMono;src:url(data:font/woff2;base64,d09GMgABAAAAAAVEABAAAAAAChQAAATrAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGigbHhwoBmA/U1RBVF4AZBEICogshw8LIAABNgIkAzwEIAWEPgcgDAcbQQijooxMAsn++sAmMl2HvSpCi2TJMsIOSJvr1qsbh5svgFmfvRTMa1E0I579fif1CAOBI0FVY9mzd48BZOGiGYRLRVkgYyKjCGUUOiRN/PN69X8yz8mCzhC5wRjZAfigP9O+7b7VykVLtWCn7vPwdnv/7ohP8uYt0JYdUNgWeCKRRM1D/ZlwgNj/AO2w3XTrlJj+KQ/pswD2P1Nh2ZCa/8tpcwmsCRwtsjC6u9q/bYvG0r2oKAwD2yBrAAYSLaBeYBEFwHFm1VXp9QHKiL97QgRiAYDxxIgXICFhEhVLBKJyLcHWBrsfLvOAfwEIRJXbIWBenThS3TqMAGRO+zKkaQKw24YAWs+bNRAHBRgiNsqys2UBYJtC3frz9yUWX0+1hWDPxYJ1+x4UukAkzECqc6CU4BoudjFg5ExVsQSk3IyLHLFIBAABByy8psFewJ6rNAB9+OJwloHOl53XBUg05hwo5JNTVtXUTW/YDKuhXeTmPOOJrXaPeTQBJVgHJMBwBPm214F2QD+IXRglcxhLVypdGTTlZ8QvREcSkuPn4mfqUmJTuqP5eoPomzhbbBB5MMEG+w1x5kB0EPyeoG9ZwIa+vly5MAb7PAAt7yZBSItgBxwgKOI8juGHfQUBfzLJNamHvwIYUiXPqvNUwD8cUByWcyANn/fiw9KGh1EdA1Ae1JdxvkCAAGIPag2MBZcdi+3jAUISGALvd+Df3IKUnPznK8RjnyDOxsE6oInEOv74jfLhon/m+pj0rYXYoqAQF/QBqNyjrOW1v7fpl1vkFXOeVESGeYXVwBiMOsXRCfowvWKdcVcsGmkwIUTJThnCvJzSatSUQnxMoo8yq+YZV82qVUSyIiDRaZEsjh6mZbG0iE50coIQv0UplRqO1j+i5xiNklJt8oJQJweEbC3+XCJT87Eei35qCrv9LP89X5qYMnjM2w6lgdM/rDdwShViqIcpxMAhlJRI44aHKWksKUEPiRiVCsrGm2F10r+z/GW2696ltxHF6XWIQ8sXwP+Gb6Bnad1bP1OXUtdaObgmNG3vcuRf700aNoJrr3jhMDohksbR/bQ01tpo8MXQA0gaL0AuDULU/dTBr1HTgCgIp2+Ed9ZrZn3pauI5w9GpW6RkfMGHrv+nokKFGr9KgQDRPwGNnXBpeomK2Hl7KF+NrfPzSM+qVRRHxWEh5caojY+iowOZemvz168thHvYaTZaY+74jitheZqP/L+/I/lpZ+O+ly1EeNhtM9uTwTQUTU4bxzzhfeIJ/okff2QM2oe9cPi6Z3nFu77uXVn25IOgcxEExW+cB/Rn2qkQsNkPjhhJjNa/hp17BJwczj4OcHK8//Sp+j+0sLsGQQZA+FdB3yCG9FcwBMwmmVCG4GEx7zURcKwQOupoyKEVnwTAHQIJZoTNC9oFzv+5GKMctQiw7uPOkVw/cky8XY5T736OVyvPCchmZwdV25AQxEoH3oaBOAnEij5zIjjo0VCTUmfRlVJVkhGSU1JQ1GWV00VrSymp63BoqGs45pVT0FOV0haU09ZR4t61RuyEmIhI37U2KFhr1FgsDSuaxnvzU+ce6xkNTTe0c0RiBcK9b43/DZ3rIuZlbm0NZTkZ3WVIT1dRQ1sK7NmEsLypQ41EKiix6T1pJzJ170V66JfMN7zvnI1u/0MMkNTl+P/8BA==) format("woff2")}
+    svg{font-family:ProfileMono,'Courier New',monospace}
+    .pop,.rise,.flip,.trace,.flash,.noise,.sweep{transform-box:fill-box;transform-origin:center;animation-duration:12s;animation-iteration-count:infinite}
+    .pop{animation-name:pop}.rise{animation-name:rise}.flip{animation-name:flip}.trace{animation-name:trace;transform-origin:top}.flash{animation-name:flash}
+    .noise{opacity:0;animation-name:noise}.sweep{opacity:0;animation-name:sweep}
+    @keyframes pop{0%,100%{opacity:0;transform:scale(.4)}12%,86%{opacity:1;transform:scale(1)}94%{opacity:0;transform:scale(.4)}}
+    @keyframes rise{0%,100%{opacity:0;transform:translateY(-18px)}15%,86%{opacity:1;transform:translateY(0)}94%{opacity:0;transform:translateY(10px)}}
+    @keyframes flip{0%,100%{opacity:0;transform:scaleX(0)}14%,86%{opacity:1;transform:scaleX(1)}94%{opacity:0;transform:scaleX(0)}}
+    @keyframes trace{0%,100%{opacity:0;transform:scaleY(0)}19%,86%{opacity:1;transform:scaleY(1)}94%{opacity:0;transform:scaleY(0)}}
+    @keyframes flash{0%,100%{opacity:0}15%,86%{opacity:1}94%{opacity:0}}
+    @keyframes noise{0%,95%,100%{opacity:.85}14%,87%{opacity:0}}
+    @keyframes sweep{0%,22%,41%,100%{opacity:0}25%,34%{opacity:.24}22%{transform:translateX(-30px)}41%{transform:translateX(610px)}}
+    @media(prefers-reduced-motion:reduce){.pop,.rise,.flip,.trace,.flash,.noise,.sweep{animation:none}}
+  </style>
+  <rect x="1" y="1" width="1278" height="91" rx="22" fill="#140A0B" stroke="#2E1A1C"/>
+  <text x="45" y="57" font-size="32" fill="#FBF3EC" text-anchor="start">Selected projects</text>
+</svg>
