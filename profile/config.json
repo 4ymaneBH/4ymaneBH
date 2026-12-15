@@ -64,7 +64,11 @@
   "links": [
     { "name": "Instagram", "icon": "siInstagram", "url": "https://www.instagram.com/aymane_bouhou/" },
     { "name": "GitHub", "icon": "siGithub", "url": "https://github.com/4ymaneBH" },
-    { "name": "LinkedIn", "icon": "siLinkedin", "url": "https://www.linkedin.com/in/aymanebouhou1/" },
-    { "name": "Email", "icon": "siGmail", "url": "mailto:aymane.h.contact@gmail.com" }
+    { "name": "LinkedIn", "icon": "siLinkedin", "url": "https://www.linkedin.com/in/aymane-bouhou-882125264/" },
+    { "name": "Email", "icon": "siGmail", "url": "mailto:aymane.h.contact@gmail.com" },
+    { "name": "Medium", "icon": "siMedium", "url": "https://medium.com/@aymanebcontact1" },
+    { "name": "Substack", "icon": "siSubstack", "url": "https://substack.com/@aymanebouhou" },
+    { "name": "YouTube", "icon": "siYoutube", "url": "https://www.youtube.com/@BHaymane" },
+    { "name": "X", "icon": "siX", "url": "https://x.com/Aymane_BH0" }
   ]
 }

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="295" height="99" viewBox="0 0 295 99" role="img" aria-labelledby="title">
+  <title id="title">Substack</title>
+  <style>
+    @font-face{font-family:ProfileMono;src:url(data:font/woff2;base64,d09GMgABAAAAAARwABAAAAAACHgAAAQWAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhwoBmA/U1RBVF4ATBEICoVghQILFAABNgIkAxQEIAWEPgcgDAcb7gbIHoPjbokllGilDePPYyMP6vHw/P6efu3zfM/ASAAaldyFJKSJM2niJKIbdTL/9ztaM+eS53sCh5jwBRA3cGF6IltAErq6rg5QlVVVHfV/GWzhiWvq58I2m1cDj2Y8i0iL1oFUA42g7KNAyhcgA9q92MBoG3Q3MZBnxxdvgRaAEOpCAOAYUejB+GCzNSYXtClDE4zoB5lF+bR/R7RRgm6Yg1VOK7EzKqTjeRfAIsYc64EZMoBEg+cbOBfOBPDAEmulv/+/wvCK5T6AXfj6ljQofUAfzfe2TOiASmoAys50poEBv194YD3CIMNalIQUbXjKTOYU5ThLuoNU50GsB4hHIKG0cypSbZPxqeJE/GSJuLy1JkowCtRvNi+765rzr2EI0aQ13vuKdkCBX8QCAFAGhCQJX8LwnvhIq9GWK+37o8fevOmHH77Ox9/G0Zuxnpoujt6+rb9eVtBmceyVboIx7tevHXr1atlxOsp4HH4hSj06pmBLRRSdD71afuJtYGb0zKHnmzTZQgFFJVua5w+zjNHwfgEaPDMXx8D3Uq6Q749D/NycU16B+/wdng6YZvGiF371ce49jaN79wPzsG/HtVsdFLiD3lQXXRpqEURZVqRDOdvULOW0cSj7Oa9Gt+tSNMLfhQiDVCnViInlVfnz2Khh2JbXC9keki6P1HPgW82ViYQCGcFcoclfxnvrhq1Fg4jwJxjwp+GN+0zmuNf9jGC94DHk8wrUpqk7vWQx6tr2ZXt+TQ6quRqZXcq0PFlhLK1+hUUNlV0nHezPog/oIrZvcFDi0Cud8SJ5Nxx5VMx8uVJ2SWbJJ2RqySUJNtAaihiDE5ZfUnBC8N8oyHqS4kXTMh5PqFZILkvUSiFPxp9CFG89CeQHdD53+/PmG823e2dv/87/0q3GWzzZY0RB+fIiRzA99fPNgmzrsug0hpAtPGsl9beQ///QQaxvs5MHj/S4r8tm1Jkinhhk5lmMauV1x/Xr6PqnxZ+U00SXHLDYIKuVaBiFJVIVwZOpJPwu0XoFAAJpbFmp/HeE7BH9qlNL3+Dji0vXBI8Pz77/xW8uJR/1M6qSFeFPmE8rR1T/9z4BGC8R7W9DdOSC3EgIAcHQcE7dFdX5/EoSsuNKotzAHX+WxtDDJ2PSyhNjyWTnjGUjpIwV3ZgMVcNMOgUtdNoq71GI1n1o8c5tdGCxsqKoEr2GqIKsOK+krLSMBoOkBoWaqKySOrOykrIVDklpawqiajySauqyY3KNY1rFxMBYnxvnXsanV5yXkIGC8PTZ2vInTiqVVWypvTF41xQ9bIxztYDkKncms6kpy0mKryWTW9OQUVablZrfs9FQqREI0NCkZY3KtyZmVVxZEe2EY2nv7Syg8vxrhgmE8RvR3JtOAQA=) format("woff2")}
+    svg{font-family:ProfileMono,'Courier New',monospace}
+    .pop,.rise,.flip,.trace,.flash,.noise,.sweep{transform-box:fill-box;transform-origin:center;animation-duration:12s;animation-iteration-count:infinite}
+    .pop{animation-name:pop}.rise{animation-name:rise}.flip{animation-name:flip}.trace{animation-name:trace;transform-origin:top}.flash{animation-name:flash}
+    .noise{opacity:0;animation-name:noise}.sweep{opacity:0;animation-name:sweep}
+    @keyframes pop{0%,100%{opacity:0;transform:scale(.4)}12%,86%{opacity:1;transform:scale(1)}94%{opacity:0;transform:scale(.4)}}
+    @keyframes rise{0%,100%{opacity:0;transform:translateY(-18px)}15%,86%{opacity:1;transform:translateY(0)}94%{opacity:0;transform:translateY(10px)}}
+    @keyframes flip{0%,100%{opacity:0;transform:scaleX(0)}14%,86%{opacity:1;transform:scaleX(1)}94%{opacity:0;transform:scaleX(0)}}
+    @keyframes trace{0%,100%{opacity:0;transform:scaleY(0)}19%,86%{opacity:1;transform:scaleY(1)}94%{opacity:0;transform:scaleY(0)}}
+    @keyframes flash{0%,100%{opacity:0}15%,86%{opacity:1}94%{opacity:0}}
+    @keyframes noise{0%,95%,100%{opacity:.85}14%,87%{opacity:0}}
+    @keyframes sweep{0%,22%,41%,100%{opacity:0}25%,34%{opacity:.24}22%{transform:translateX(-30px)}41%{transform:translateX(610px)}}
+    @media(prefers-reduced-motion:reduce){.pop,.rise,.flip,.trace,.flash,.noise,.sweep{animation:none}}
+  </style>
+  <rect x="1" y="1" width="293" height="97" fill="#FBF3EC" stroke="#EAD3CC"/>
+  <rect x="21" y="25" width="49" height="49" fill="#F1E2DD"/><g class="flip" style="animation-delay:800ms"><path d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z" fill="#9A0B10" fill-rule="evenodd" transform="translate(33 37) scale(1.0416666666666667)"/></g><text x="86" y="58" font-size="23" fill="#1E0B0C" text-anchor="start">Substack</text><text x="272" y="58" font-size="23" fill="#9A0B10" text-anchor="end">↗</text>
+</svg>

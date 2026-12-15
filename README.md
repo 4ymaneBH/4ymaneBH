@@ -38,8 +38,15 @@
 <p align="center">
   <a href="https://www.instagram.com/aymane_bouhou/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-1-dark.svg"><img src="./profile/cards/link-1-light.svg" width="23%" alt="Instagram"></picture></a>
   <a href="https://github.com/4ymaneBH"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-2-dark.svg"><img src="./profile/cards/link-2-light.svg" width="23%" alt="GitHub"></picture></a>
-  <a href="https://www.linkedin.com/in/aymanebouhou1/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-3-dark.svg"><img src="./profile/cards/link-3-light.svg" width="23%" alt="LinkedIn"></picture></a>
+  <a href="https://www.linkedin.com/in/aymane-bouhou-882125264/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-3-dark.svg"><img src="./profile/cards/link-3-light.svg" width="23%" alt="LinkedIn"></picture></a>
   <a href="mailto:aymane.h.contact@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-4-dark.svg"><img src="./profile/cards/link-4-light.svg" width="23%" alt="Email"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://medium.com/@aymanebcontact1"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-5-dark.svg"><img src="./profile/cards/link-5-light.svg" width="23%" alt="Medium"></picture></a>
+  <a href="https://substack.com/@aymanebouhou"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-6-dark.svg"><img src="./profile/cards/link-6-light.svg" width="23%" alt="Substack"></picture></a>
+  <a href="https://www.youtube.com/@BHaymane"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-7-dark.svg"><img src="./profile/cards/link-7-light.svg" width="23%" alt="YouTube"></picture></a>
+  <a href="https://x.com/Aymane_BH0"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-8-dark.svg"><img src="./profile/cards/link-8-light.svg" width="23%" alt="X"></picture></a>
 </p>
 
 <p align="center">
