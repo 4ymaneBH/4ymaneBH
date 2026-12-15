@@ -18,7 +18,7 @@
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="GitHub stats. Public + private activity. Commits: 1,812, PRs: 111, Issues: 1, Stars: 12, Repos: 41."></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img src="./profile/cards/languages-light.svg" width="49%" alt="Repository languages. Includes private repositories. Python 56%, TypeScript 25%, Jupyter Notebook 14%, JavaScript 2%, CSS 1%, Other 2%."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img src="./profile/cards/languages-light.svg" width="49%" alt="Repository languages. Includes private repositories. Python 56%, TypeScript 24%, Jupyter Notebook 14%, JavaScript 3%, CSS 1%, Other 2%."></picture>
 </p>
 
 <p align="center">
