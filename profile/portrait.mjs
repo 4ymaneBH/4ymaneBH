@@ -44,7 +44,7 @@ function inside(x, y, polygon) {
 }
 
 export async function portrait({ crop, outline } = {}) {
-  const photo = sharp(fileURLToPath(new URL('avatar.jpg', import.meta.url)));
+  const photo = sharp(fileURLToPath(new URL('avatar.png', import.meta.url)));
   const { width, height } = await photo.metadata();
   if (crop) {
     const [left, top, w, h] = crop;
