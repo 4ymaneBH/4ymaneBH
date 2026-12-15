@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/terminal-dark.svg"><img src="./profile/cards/terminal-light.svg" width="100%" alt="Terminal profile of Aymane Bouhou, AI Engineer. Focus: AI Agents, Full-Stack. Domain: Digital Health. Stack: Python, FastAPI, Next.js, React Native. Building: Useful intelligent systems. Learn. Build. Improve."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/terminal-profile-dark.svg"><img src="./profile/cards/terminal-profile-light.svg" width="100%" alt="Terminal profile of Aymane Bouhou, AI Engineer. Focus: AI Agents, Full-Stack. Domain: Digital Health. Stack: Python, FastAPI, Next.js, React Native. Building: Useful intelligent systems. Learn. Build. Improve."></picture>
 </p>
 
 <p align="center">

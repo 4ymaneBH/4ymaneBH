@@ -1,18 +1,24 @@
 import { streaks } from './activity.mjs';
+import { pixelGlyphs } from './portrait.mjs';
 import { animate, escape, label, rect } from './svg.mjs';
 
-const nameArt = [
-  "    _ __   ____  __    _    _   _ _____",
-  "   / \\\\ \\ / /  \\/  |  / \\  | \\ | | ____|",
-  "  / _ \\\\ V /| |\\/| | / _ \\ |  \\| |  _|",
-  " / ___ \\| | | |  | |/ ___ \\| |\\  | |___",
-  "/_/   \\_\\_| |_|  |_/_/   \\_\\_| \\_|_____|",
-  " ____   ___  _   _ _   _  ___  _   _",
-  "| __ ) / _ \\| | | | | | |/ _ \\| | | |",
-  "|  _ \\| | | | | | | |_| | | | | | | |",
-  "| |_) | |_| | |_| |  _  | |_| | |_| |",
-  "|____/ \\___/ \\___/|_| |_|\\___/ \\___/",
-];
+function terminalName(name, theme) {
+  const [first, ...rest] = name.trim().toUpperCase().split(/\s+/);
+  const lines = rest.length ? [first, rest.join(' ')] : [first];
+  const maximum = Math.max(...lines.map((line) => line.length));
+  const step = Math.min(14, Math.floor(500 / (maximum * 6 - 1)));
+  const artwork = lines.map((line, index) => {
+    const top = 165 + index * 118;
+    const glyphs = [...line].map((letter) => pixelGlyphs[letter]);
+    if (glyphs.some((glyph) => !glyph)) {
+      return label(59, top + step * 6, line, { size: step * 7, fill: theme.accent });
+    }
+    return glyphs.map((glyph, column) => glyph.map((row, y) => [...row].map((bit, x) => (
+      bit === '1' ? rect(59 + (column * 6 + x) * step, top + y * step, step - 1, step - 1, theme.accent) : ''
+    )).join('')).join('')).join('');
+  }).join('\n  ');
+  return `<g id="terminal-name" aria-label="${escape(name)}">${artwork}</g>`;
+}
 
 function terminalPanel(theme, x, title) {
   return rect(x, 75, 588, 384, theme.paper, { stroke: theme.border })
@@ -48,10 +54,6 @@ export function terminalCard(config, theme) {
     return label(684, y, i + 1, { size: 15, fill: theme.muted, anchor: 'end' })
       + animate('flash', i * 85, `<text x="706" y="${y}" font-size="17" xml:space="preserve">${spans}</text>`);
   }).join('\n  ');
-  const banner = nameArt.map((row, i) => {
-    const y = 163 + i * 22 + (i >= 5 ? 12 : 0);
-    return animate('flash', 120 + i * 115, label(59, y, row, { size: 22, fill: theme.accent }));
-  }).join('\n  ');
   const body = [
     rect(21, 20, 1238, 460, 'none', { stroke: theme.squares[4] }),
     rect(450, 29, 380, 34, theme.squares[0]),
@@ -59,15 +61,15 @@ export function terminalCard(config, theme) {
     terminalPanel(theme, 42, '~/profile/name.sh'),
     terminalPanel(theme, 650, 'about-me.ts'),
     label(59, 136, `$ figlet ${config.name.toUpperCase()}`, { size: 16, fill: theme.muted }),
-    `<g xml:space="preserve" style="white-space:pre" font-weight="700">${banner}</g>`,
-    animate('flash', 1250, rect(569, 356, 10, 20, theme.accent)),
+    terminalName(config.name, theme),
+    animate('flash', 1250, rect(569, 362, 10, 20, theme.accent)),
     label(59, 417, 'echo "Building AI agents, digital health products, and useful software."', { size: 13, fill: theme.muted }),
     label(59, 440, '$ status: learning, building, improving...', { size: 15 }),
     codeLines,
     animate('flash', 1150, rect(1038, 394, 9, 15, theme.accent)),
   ].join('\n  ');
   return {
-    id: 'terminal', width: 1280, height: 500, seconds: 13, body,
+    id: 'terminal-profile', width: 1280, height: 500, seconds: 13, body,
     alt: `Terminal profile of ${config.name}, ${role}. Focus: ${focus.join(', ')}. Domain: ${domain}. Stack: ${stack.join(', ')}. Building: ${building}. ${mindset}`,
   };
 }
