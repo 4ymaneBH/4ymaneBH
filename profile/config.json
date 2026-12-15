@@ -61,6 +61,11 @@
       "tags": ["Voice AI", "Digital health", "Evaluation"]
     }
   ],
+  "openTo": [
+    "Consulting on AI systems — architecture through deployment — and hackathon teams.",
+    "Happiest talking about agent orchestration, RAG that survives real data, and getting LLM features safe enough to ship."
+  ],
+  "signOff": "Built in public from Rabat.",
   "links": [
     { "name": "Instagram", "icon": "siInstagram", "url": "https://www.instagram.com/aymane_bouhou/" },
     { "name": "GitHub", "icon": "siGithub", "url": "https://github.com/4ymaneBH" },

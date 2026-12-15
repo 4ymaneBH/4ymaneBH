@@ -223,6 +223,16 @@ function project(theme, item, index) {
   };
 }
 
+function openTo() {
+  const lines = config.openTo.flatMap((paragraph) => wrap(paragraph, 83));
+  return {
+    id: 'open-to', width: 1280, height: 107 + lines.length * 33,
+    alt: `Open to. ${config.openTo.join(' ')}`,
+    body: label(45, 57, 'Open to', { size: 32 })
+      + blocks(lines, (line, i) => label(45, 106 + i * 33, line, { size: 23 })),
+  };
+}
+
 function link(theme, item, index) {
   const { name, icon: logo, url } = item;
   return {
@@ -240,9 +250,10 @@ function footer(theme) {
   }).join('');
   return {
     id: 'footer', width: 1280, height: 178, seconds: 11,
-    alt: 'git push origin main. Everything up-to-date.',
+    alt: `git push origin main. Everything up-to-date. ${config.signOff}`,
     body: label(45, 58, '$ git push origin main', { size: 27 }) + bar
-      + animate('flash', 1750, label(45, 145, 'Everything up-to-date', { size: 23, fill: accent })),
+      + animate('flash', 1750, label(45, 145, 'Everything up-to-date', { size: 23, fill: accent }))
+      + label(1234, 145, config.signOff, { size: 23, fill: muted, anchor: 'end' }),
   };
 }
 
@@ -257,6 +268,7 @@ function rows(theme) {
     [{ id: 'projects', width: 1280, height: 93, alt: 'Selected projects', body: label(45, 57, 'Selected projects', { size: 32 }) }],
     config.projects.slice(0, 2).map((item, i) => project(theme, item, i)),
     config.projects.slice(2).map((item, i) => project(theme, item, i + 2)),
+    [openTo()],
     ...linkRows,
     [footer(theme)],
   ];

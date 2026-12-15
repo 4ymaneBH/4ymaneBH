@@ -36,6 +36,10 @@
 </p>
 
 <p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/open-to-dark.svg"><img src="./profile/cards/open-to-light.svg" width="100%" alt="Open to. Consulting on AI systems — architecture through deployment — and hackathon teams. Happiest talking about agent orchestration, RAG that survives real data, and getting LLM features safe enough to ship."></picture>
+</p>
+
+<p align="center">
   <a href="https://www.instagram.com/aymane_bouhou/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-1-dark.svg"><img src="./profile/cards/link-1-light.svg" width="23%" alt="Instagram"></picture></a>
   <a href="https://github.com/4ymaneBH"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-2-dark.svg"><img src="./profile/cards/link-2-light.svg" width="23%" alt="GitHub"></picture></a>
   <a href="https://www.linkedin.com/in/aymane-bouhou-882125264/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-3-dark.svg"><img src="./profile/cards/link-3-light.svg" width="23%" alt="LinkedIn"></picture></a>
@@ -50,5 +54,5 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/footer-dark.svg"><img src="./profile/cards/footer-light.svg" width="100%" alt="git push origin main. Everything up-to-date."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/footer-dark.svg"><img src="./profile/cards/footer-light.svg" width="100%" alt="git push origin main. Everything up-to-date. Built in public from Rabat."></picture>
 </p>
