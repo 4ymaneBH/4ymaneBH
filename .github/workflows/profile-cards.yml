@@ -32,12 +32,11 @@ jobs:
       - name: Fetch GitHub statistics
         run: |
           if [ -z "$PROFILE_PRIVATE_TOKEN" ]; then
-            echo "::error::Set SUMMARY_GITHUB_TOKEN to refresh private contribution and language totals."
+            echo "::error::Set SUMMARY_GITHUB_TOKEN to refresh statistics for private repositories."
             exit 1
           fi
           npm run fetch
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PROFILE_PRIVATE_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN }}
       - run: npm run render
       - name: Commit regenerated cards

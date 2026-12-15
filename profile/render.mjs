@@ -23,7 +23,7 @@ const fmt = new Intl.NumberFormat('en-US');
 const dateFormat = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
 const monthFormat = new Intl.DateTimeFormat('en-US', { month: 'short', timeZone: 'UTC' });
 const sampleText = snapshot ? '' : ', Sample data';
-const { includesPrivateLanguages, includesPrivateContributions } = activity;
+const { includesPrivateStats, includesPrivateLanguages, includesPrivateContributions } = activity;
 const sampleBadge = (right) => snapshot ? '' : label(right, 57, 'Sample data', { size: 19, fill: accent, anchor: 'end' });
 const blocks = (items, build) => items.map(build).join('\n  ');
 
@@ -123,10 +123,12 @@ function stats(theme) {
     return squares + animate('rise', 900 + i * 85, label(x + 38, 306 - Math.max(1, height) * 19, fmt.format(value), { size: 22, anchor: 'middle' }))
       + label(x + 38, 345, name, { size: 19, fill: muted, anchor: 'middle' });
   });
+  const scope = includesPrivateStats ? 'Public + private' : 'Public';
+  const badge = snapshot ? label(590, 57, scope, { size: 19, fill: accent, anchor: 'end' }) : sampleBadge(590);
   return {
     id: 'stats', width: 630, height: 386,
-    alt: `Public GitHub stats${sampleText}. ${metrics.map(([name, value]) => `${name}: ${fmt.format(value)}`).join(', ')}.`,
-    body: label(42, 57, 'Public GitHub stats', { size: 32 }) + sampleBadge(590)
+    alt: `GitHub stats${sampleText}.${snapshot ? ` ${scope} activity.` : ''} ${metrics.map(([name, value]) => `${name}: ${fmt.format(value)}`).join(', ')}.`,
+    body: label(42, 57, 'GitHub stats', { size: 32 }) + badge
       + label(42, 92, 'Past year / stars and repos all-time', { size: 19, fill: muted }) + columns,
   };
 }

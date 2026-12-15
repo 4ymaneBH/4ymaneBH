@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="Public GitHub stats. Commits: 300, PRs: 7, Issues: 0, Stars: 9, Repos: 17."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="GitHub stats. Public + private activity. Commits: 2,426, PRs: 118, Issues: 14, Stars: 12, Repos: 41."></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img src="./profile/cards/languages-light.svg" width="49%" alt="Repository languages. Includes private repositories. Python 56%, TypeScript 25%, Jupyter Notebook 14%, JavaScript 2%, CSS 1%, Other 2%."></picture>
 </p>
 
