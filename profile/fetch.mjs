@@ -2,17 +2,18 @@ import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 
 const { username } = JSON.parse(await readFile(new URL('config.json', import.meta.url), 'utf8'));
 const token = process.env.GITHUB_TOKEN;
+const privateToken = process.env.PROFILE_PRIVATE_TOKEN;
 
 if (!token) {
   console.log('GITHUB_TOKEN is missing. Skipping the GitHub data refresh.');
   process.exit(0);
 }
 
-async function query(graphql, variables) {
+async function query(authToken, graphql, variables) {
   const response = await fetch('https://api.github.com/graphql', {
     method: 'POST',
     headers: {
-      Authorization: `Bearer ${token}`,
+      Authorization: `Bearer ${authToken}`,
       'Content-Type': 'application/json',
       'User-Agent': `${username}-profile-cards`,
     },
@@ -26,20 +27,48 @@ async function query(graphql, variables) {
 
   const { data, errors } = await response.json();
   if (errors?.length) {
+    if (authToken === privateToken) {
+      throw new Error('GitHub GraphQL could not read the private profile data. Check PROFILE_PRIVATE_TOKEN access.');
+    }
     throw new Error(errors.map(({ message }) => message).join('\n'));
+  }
+  if (!data?.user) {
+    throw new Error(`GitHub GraphQL did not return the profile for ${username}.`);
   }
 
   return data.user;
 }
 
-const { contributionsCollection: activity, followers } = await query(
-  `query ProfileActivity($login: String!) {
+const { contributionsCollection: publicActivity, followers } = await query(
+  token,
+  `query ProfilePublicActivity($login: String!) {
     user(login: $login) {
       followers { totalCount }
       contributionsCollection {
-        totalCommitContributions
-        totalPullRequestContributions
-        totalIssueContributions
+        commits: commitContributionsByRepository(maxRepositories: 100) {
+          repository { visibility }
+          contributions(first: 1) { totalCount }
+        }
+        pullRequests: pullRequestContributionsByRepository(maxRepositories: 100) {
+          repository { visibility }
+          contributions(first: 1) { totalCount }
+        }
+        issues: issueContributionsByRepository(maxRepositories: 100) {
+          repository { visibility }
+          contributions(first: 1) { totalCount }
+        }
+      }
+    }
+  }`,
+  { login: username },
+);
+
+const { contributionsCollection: { contributionCalendar, restrictedContributionsCount } } = await query(
+  privateToken || token,
+  `query ProfileCalendar($login: String!) {
+    user(login: $login) {
+      contributionsCollection {
+        restrictedContributionsCount
         contributionCalendar {
           totalContributions
           weeks { contributionDays { date contributionCount contributionLevel weekday } }
@@ -50,51 +79,69 @@ const { contributionsCollection: activity, followers } = await query(
   { login: username },
 );
 
-const languages = {};
-let stars = 0;
-let repos = 0;
-let cursor = null;
-do {
-  const { repositories } = await query(
-    `query ProfileRepositories($login: String!, $after: String) {
-      user(login: $login) {
-        repositories(first: 50, after: $after, ownerAffiliations: [OWNER], privacy: PUBLIC, isFork: false) {
-          totalCount
-          pageInfo { hasNextPage endCursor }
-          nodes {
-            stargazerCount
-            languages(first: 100, orderBy: { field: SIZE, direction: DESC }) {
-              edges { size node { name color } }
+const languages = new Map();
+async function aggregateRepositories(authToken, privacy) {
+  const publicRepos = privacy === 'PUBLIC';
+  let stars = 0;
+  let count = 0;
+  let cursor = null;
+  do {
+    const { repositories } = await query(
+      authToken,
+      `query ProfileRepositories($login: String!, $after: String, $privacy: RepositoryPrivacy!, $publicRepos: Boolean!) {
+        user(login: $login) {
+          repositories(first: 50, after: $after, ownerAffiliations: [OWNER], privacy: $privacy, isFork: false) {
+            pageInfo { hasNextPage endCursor }
+            nodes {
+              stargazerCount @include(if: $publicRepos)
+              languages(first: 100, orderBy: { field: SIZE, direction: DESC }) {
+                edges { size node { name color } }
+              }
             }
           }
         }
+      }`,
+      { login: username, after: cursor, privacy, publicRepos },
+    );
+    count += repositories.nodes.length;
+    for (const repo of repositories.nodes) {
+      if (publicRepos) stars += repo.stargazerCount;
+      for (const { node, size } of repo.languages?.edges ?? []) {
+        const language = languages.get(node.name) ?? { name: node.name, color: node.color, bytes: 0 };
+        language.bytes += size;
+        languages.set(node.name, language);
       }
-    }`,
-    { login: username, after: cursor },
-  );
-  repos = repositories.totalCount;
-  for (const repo of repositories.nodes) {
-    stars += repo.stargazerCount;
-    for (const { node, size } of repo.languages.edges) {
-      languages[node.name] ??= { name: node.name, color: node.color, bytes: 0 };
-      languages[node.name].bytes += size;
     }
-  }
-  cursor = repositories.pageInfo.hasNextPage ? repositories.pageInfo.endCursor : null;
-} while (cursor);
+    cursor = repositories.pageInfo.hasNextPage ? repositories.pageInfo.endCursor : null;
+  } while (cursor);
+  return { stars, count };
+}
+
+const { stars, count: repos } = await aggregateRepositories(token, 'PUBLIC');
+if (privateToken) {
+  const { count } = await aggregateRepositories(privateToken, 'PRIVATE');
+  if (!count) throw new Error('PROFILE_PRIVATE_TOKEN did not return any owned private non-fork repositories.');
+}
+
+const publicTotal = (groups) => groups.reduce(
+  (sum, group) => sum + (group.repository.visibility === 'PUBLIC' ? group.contributions.totalCount : 0),
+  0,
+);
 
 const snapshot = {
   username,
+  includesPrivateLanguages: Boolean(privateToken),
+  includesPrivateContributions: Boolean(privateToken) || restrictedContributionsCount > 0,
   stats: {
-    commits: activity.totalCommitContributions,
-    pullRequests: activity.totalPullRequestContributions,
-    issues: activity.totalIssueContributions,
+    commits: publicTotal(publicActivity.commits),
+    pullRequests: publicTotal(publicActivity.pullRequests),
+    issues: publicTotal(publicActivity.issues),
     stars,
     repos,
     followers: followers.totalCount,
   },
-  languages: Object.values(languages),
-  calendar: activity.contributionCalendar,
+  languages: [...languages.values()],
+  calendar: contributionCalendar,
 };
 
 const dataDir = new URL('data/', import.meta.url);

@@ -23,6 +23,7 @@ const fmt = new Intl.NumberFormat('en-US');
 const dateFormat = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
 const monthFormat = new Intl.DateTimeFormat('en-US', { month: 'short', timeZone: 'UTC' });
 const sampleText = snapshot ? '' : ', Sample data';
+const { includesPrivateLanguages, includesPrivateContributions } = activity;
 const sampleBadge = (right) => snapshot ? '' : label(right, 57, 'Sample data', { size: 19, fill: accent, anchor: 'end' });
 const blocks = (items, build) => items.map(build).join('\n  ');
 
@@ -124,8 +125,8 @@ function stats(theme) {
   });
   return {
     id: 'stats', width: 630, height: 386,
-    alt: `GitHub stats${sampleText}. ${metrics.map(([name, value]) => `${name}: ${fmt.format(value)}`).join(', ')}.`,
-    body: label(42, 57, 'GitHub stats', { size: 32 }) + sampleBadge(590)
+    alt: `Public GitHub stats${sampleText}. ${metrics.map(([name, value]) => `${name}: ${fmt.format(value)}`).join(', ')}.`,
+    body: label(42, 57, 'Public GitHub stats', { size: 32 }) + sampleBadge(590)
       + label(42, 92, 'Past year / stars and repos all-time', { size: 19, fill: muted }) + columns,
   };
 }
@@ -145,9 +146,9 @@ function languages(theme) {
   }) : label(315, 140, 'No language data', { size: 20, fill: muted });
   return {
     id: 'languages', width: 630, height: 386,
-    alt: `Repository languages${sampleText}. ${shares.map(({ name, squares }) => `${name} ${squares}%`).join(', ')}.`,
+    alt: `Repository languages${sampleText}.${includesPrivateLanguages ? ' Includes private repositories.' : ''} ${shares.map(({ name, squares }) => `${name} ${squares}%`).join(', ')}.`,
     body: label(42, 57, 'Languages', { size: 32 }) + sampleBadge(590)
-      + label(42, 92, 'Each square is 1% of detected code', { size: 19, fill: muted }) + grid + legend,
+      + label(42, 92, includesPrivateLanguages ? '1 square = 1% of public + private code' : 'Each square is 1% of detected code', { size: 19, fill: muted }) + grid + legend,
   };
 }
 
@@ -178,9 +179,9 @@ function contributions(theme) {
   const dates = ({ start, end }) => start ? `${dateFormat.format(new Date(start))} - ${dateFormat.format(new Date(end))}` : 'No active streak';
   return {
     id: 'streak', width: 1280, height: 330, seconds: 14,
-    alt: `Contribution calendar${sampleText}. ${fmt.format(totalContributions)} contributions in the past year. Current streak: ${current.length} days. Longest streak: ${longest.length} days.`,
+    alt: `Contribution calendar${sampleText}.${includesPrivateContributions ? ' Includes private activity.' : ''} ${fmt.format(totalContributions)} contributions in the past year. Current streak: ${current.length} days. Longest streak: ${longest.length} days.`,
     body: label(46, 57, 'Contribution streak', { size: 32 }) + sampleBadge(1224)
-      + label(47, 88, 'Past year', { size: 19, fill: muted }) + grid
+      + label(47, 88, includesPrivateContributions ? 'Past year / includes private activity' : 'Past year', { size: 19, fill: muted }) + grid
       + rect(840, 81, 1, 205, theme.border)
       + label(872, 121, fmt.format(totalContributions), { size: 34, fill: accent })
       + label(872, 151, 'Total contributions', { size: 20, fill: muted })
