@@ -18,15 +18,15 @@
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="GitHub stats. Public + private activity. Commits: 1,812, PRs: 111, Issues: 1, Stars: 12, Repos: 41."></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img src="./profile/cards/languages-light.svg" width="49%" alt="Repository languages. Includes private repositories. Python 56%, TypeScript 24%, Jupyter Notebook 14%, JavaScript 3%, CSS 1%, Other 2%."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img src="./profile/cards/languages-light.svg" width="49%" alt="Repository languages. Includes private repositories. Python 55%, TypeScript 24%, Jupyter Notebook 14%, JavaScript 4%, CSS 1%, Other 2%."></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-summary-dark.svg"><img src="./profile/cards/streak-summary-light.svg" width="100%" alt="GitHub streak summary. 2,738 total contributions (Aug 10, 2023 - Present). Current streak: 12 days. Longest streak: 28 days."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-summary-dark.svg"><img src="./profile/cards/streak-summary-light.svg" width="100%" alt="GitHub streak summary. 2,750 total contributions (Aug 10, 2023 - Present). Current streak: 12 days. Longest streak: 28 days."></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img src="./profile/cards/streak-light.svg" width="100%" alt="Contribution calendar. Includes private activity. 2,606 contributions in the past year. Current streak: 12 days. Longest streak: 28 days."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img src="./profile/cards/streak-light.svg" width="100%" alt="Contribution calendar. Includes private activity. 2,618 contributions in the past year. Current streak: 12 days. Longest streak: 28 days."></picture>
 </p>
 
 <p align="center">
