@@ -57,7 +57,7 @@ export function languageShares(languages) {
   return shares;
 }
 
-export function streaks(weeks) {
+export function streaks(weeks, asOf) {
   const days = weeks.flatMap((week) => week.contributionDays);
   const empty = { length: 0, start: '', end: '' };
   let run = empty;
@@ -70,6 +70,6 @@ export function streaks(weeks) {
     if (run.length >= longest.length) longest = run;
   }
 
-  const daysSinceRun = (Date.parse(days.at(-1)?.date) - Date.parse(run.end)) / dayMs;
-  return { longest, current: daysSinceRun <= 1 ? run : empty };
+  const daysSinceRun = (Date.parse(asOf ?? days.at(-1)?.date) - Date.parse(run.end)) / dayMs;
+  return { longest, current: daysSinceRun >= 0 && daysSinceRun <= 1 ? run : empty };
 }

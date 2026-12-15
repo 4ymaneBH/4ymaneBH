@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { activityLevel, languageShares, sampleActivity, streaks } from './activity.mjs';
+import { streakCard, terminalCard } from './featured-cards.mjs';
 import { pixelGlyphs, portrait } from './portrait.mjs';
 import { animate, escape, icon, label, rect, svg, themes, wrap } from './svg.mjs';
 
@@ -264,7 +265,8 @@ function rows(theme) {
     linkRows.push(links.slice(i, i + 4));
   }
   return [
-    [header(theme)], [about(theme)], [stack(theme)], [stats(theme), languages(theme)], [contributions(theme)],
+    [header(theme)], [terminalCard(config, theme)], [about(theme)], [stack(theme)], [stats(theme), languages(theme)],
+    [streakCard(activity, theme, !snapshot)], [contributions(theme)],
     [{ id: 'projects', width: 1280, height: 93, alt: 'Selected projects', body: label(45, 57, 'Selected projects', { size: 32 }) }],
     config.projects.slice(0, 2).map((item, i) => project(theme, item, i)),
     config.projects.slice(2).map((item, i) => project(theme, item, i + 2)),

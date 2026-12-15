@@ -7,6 +7,13 @@
   "portrait": {
     "crop": [0.2392, 0.1467, 0.5327, 0.5327]
   },
+  "terminalProfile": {
+    "focus": ["AI Agents", "Full-Stack"],
+    "domain": "Digital Health",
+    "stack": ["Python", "FastAPI", "Next.js", "React Native"],
+    "building": "Useful intelligent systems",
+    "mindset": "Learn. Build. Improve."
+  },
   "about": [
     { "date": "now", "message": "Build AI agents and digital health products" },
     { "date": "ongoing", "message": "Connect language models to real workflows with MCP" },

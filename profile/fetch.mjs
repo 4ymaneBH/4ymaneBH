@@ -1,4 +1,5 @@
 import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
+import { streaks } from './activity.mjs';
 
 const { username } = JSON.parse(await readFile(new URL('config.json', import.meta.url), 'utf8'));
 const privateToken = process.env.PROFILE_PRIVATE_TOKEN;
@@ -39,9 +40,10 @@ async function query(graphql, variables) {
   return data.user;
 }
 
-const { contributionsCollection: activity, followers } = await query(
+const { createdAt, contributionsCollection: activity, followers } = await query(
   `query ProfileCalendar($login: String!) {
     user(login: $login) {
+      createdAt
       followers { totalCount }
       contributionsCollection {
         startedAt
@@ -56,6 +58,35 @@ const { contributionsCollection: activity, followers } = await query(
   }`,
   { login: username },
 );
+
+async function allTimeStreak() {
+  const since = createdAt.slice(0, 10);
+  const today = activity.endedAt.slice(0, 10);
+  const firstYear = Number(since.slice(0, 4));
+  const lastYear = Number(today.slice(0, 4));
+  const years = Array.from({ length: lastYear - firstYear + 1 }, (_, i) => firstYear + i);
+  const yearWeeks = await Promise.all(years.map(async (year) => {
+    const from = year === firstYear ? `${since}T00:00:00Z` : `${year}-01-01T00:00:00Z`;
+    const to = year === lastYear ? activity.endedAt : `${year}-12-31T23:59:59Z`;
+    const { contributionsCollection: { contributionCalendar } } = await query(
+      `query ProfileCalendarYear($login: String!, $from: DateTime!, $to: DateTime!) {
+        user(login: $login) {
+          contributionsCollection(from: $from, to: $to) {
+            contributionCalendar { weeks { contributionDays { date contributionCount } } }
+          }
+        }
+      }`,
+      { login: username, from, to },
+    );
+    return contributionCalendar.weeks.map(({ contributionDays }) => ({
+      contributionDays: contributionDays.filter(({ date }) => date >= from.slice(0, 10) && date <= to.slice(0, 10)),
+    }));
+  }));
+  const weeks = yearWeeks.flat();
+  const totalContributions = weeks.flatMap(({ contributionDays }) => contributionDays)
+    .reduce((sum, { contributionCount }) => sum + contributionCount, 0);
+  return { since, asOf: today, totalContributions, ...streaks(weeks, today) };
+}
 
 const dateRange = `${activity.startedAt.slice(0, 10)}..${activity.endedAt.slice(0, 10)}`;
 async function searchTotal(endpoint, qualifiers) {
@@ -113,10 +144,11 @@ if (privateToken && !privateRepos.count) {
   throw new Error('PROFILE_PRIVATE_TOKEN did not return any owned private repositories.');
 }
 
-const [commits, pullRequests, issues] = await Promise.all([
+const [commits, pullRequests, issues, streakOverview] = await Promise.all([
   searchTotal('commits', `author-date:${dateRange}`),
   searchTotal('issues', `is:pr created:${dateRange}`),
   searchTotal('issues', `is:issue created:${dateRange}`),
+  allTimeStreak(),
 ]);
 
 const snapshot = {
@@ -134,6 +166,7 @@ const snapshot = {
   },
   languages: [...languages.values()],
   calendar: activity.contributionCalendar,
+  streakOverview,
 };
 
 const dataDir = new URL('data/', import.meta.url);
