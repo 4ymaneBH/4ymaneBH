@@ -1,0 +1,71 @@
+{
+  "username": "4ymaneBH",
+  "name": "Aymane Bouhou",
+  "displayName": "AYMANE",
+  "role": "AI Engineer / Agents, digital health & software",
+  "location": "Rabat, Morocco",
+  "portrait": {
+    "crop": [0.148, 0.122, 0.557, 0.557],
+    "outline": [[0.20, 0.18], [0.29, 0.08], [0.48, 0.03], [0.65, 0.08], [0.75, 0.19], [0.80, 0.40], [0.83, 0.54], [0.79, 0.73], [0.74, 0.83], [0.64, 0.94], [0.53, 0.99], [0.44, 0.91], [0.32, 0.82], [0.26, 0.71], [0.19, 0.51], [0.12, 0.35]]
+  },
+  "about": [
+    { "date": "now", "message": "Build AI agents and digital health products" },
+    { "date": "ongoing", "message": "Connect language models to real workflows with MCP" },
+    { "date": "shipped", "message": "Publish a drug label research tool with source evidence" },
+    { "date": "earlier", "message": "Build a voice assistant for medical administration" }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "siPython" },
+    { "name": "TypeScript", "icon": "siTypescript" },
+    { "name": "PyTorch", "icon": "siPytorch" },
+    { "name": "LangGraph", "icon": "siLanggraph" },
+    { "name": "CrewAI", "icon": "siCrewai" },
+    { "name": "MCP", "icon": "siModelcontextprotocol" },
+    { "name": "n8n", "icon": "siN8N" },
+    { "name": "Airflow", "icon": "siApacheairflow" },
+    { "name": "FastAPI", "icon": "siFastapi" },
+    { "name": "Next.js", "icon": "siNextdotjs" },
+    { "name": "React", "icon": "siReact" },
+    { "name": "PostgreSQL", "icon": "siPostgresql" },
+    { "name": "Redis", "icon": "siRedis" },
+    { "name": "Docker", "icon": "siDocker" },
+    { "name": "Terraform", "icon": "siTerraform" },
+    { "name": "GitHub Actions", "icon": "siGithubactions" }
+  ],
+  "projects": [
+    {
+      "name": "Label Research",
+      "url": "https://github.com/4ymaneBH/label-research",
+      "description": "Compare drug labels and trace each answer back to its source passages.",
+      "language": "Python",
+      "tags": ["Digital health", "Retrieval", "Evidence"]
+    },
+    {
+      "name": "Governed Data Analyst",
+      "url": "https://github.com/4ymaneBH/Governed-Data-Analyst-Agent-for-slack",
+      "description": "Ask business questions in Slack with governed access to SQL, docs, and charts.",
+      "language": "Python",
+      "tags": ["MCP", "Slack", "Access control"]
+    },
+    {
+      "name": "Multi-Agent Research",
+      "url": "https://github.com/4ymaneBH/multi-agent-research-system",
+      "description": "Coordinate parallel research with LangGraph and produce reports with evidence.",
+      "language": "Jupyter Notebook",
+      "tags": ["LangGraph", "MCP", "Research"]
+    },
+    {
+      "name": "Medical Voice Assistant",
+      "url": "https://github.com/4ymaneBH/Secretaire-Medicale-IA",
+      "description": "A voice assistant for medical administration with an evaluation suite.",
+      "language": "Python",
+      "tags": ["Voice AI", "Digital health", "Evaluation"]
+    }
+  ],
+  "links": [
+    { "name": "Instagram", "icon": "siInstagram", "url": "https://www.instagram.com/aymane_bouhou/" },
+    { "name": "GitHub", "icon": "siGithub", "url": "https://github.com/4ymaneBH" },
+    { "name": "LinkedIn", "icon": "siLinkedin", "url": "https://www.linkedin.com/in/aymanebouhou1/" },
+    { "name": "Email", "icon": "siGmail", "url": "mailto:aymane.h.contact@gmail.com" }
+  ]
+}
