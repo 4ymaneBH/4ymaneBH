@@ -22,11 +22,11 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-summary-dark.svg"><img src="./profile/cards/streak-summary-light.svg" width="100%" alt="GitHub streak summary. 2,829 total contributions (Aug 10, 2023 - Present). Current streak: 1 days. Longest streak: 28 days."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-summary-dark.svg"><img src="./profile/cards/streak-summary-light.svg" width="100%" alt="GitHub streak summary. 2,829 total contributions (Aug 10, 2023 - Present). Current streak: 0 days. Longest streak: 28 days."></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img src="./profile/cards/streak-light.svg" width="100%" alt="Contribution calendar. Includes private activity. 2,697 contributions in the past year. Current streak: 1 days. Longest streak: 28 days."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img src="./profile/cards/streak-light.svg" width="100%" alt="Contribution calendar. Includes private activity. 2,697 contributions in the past year. Current streak: 0 days. Longest streak: 28 days."></picture>
 </p>
 
 <p align="center">
